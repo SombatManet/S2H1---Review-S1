@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="content_more_options">More options</string>
+    <string name="content_notification">Notification</string>
+
+    <!-- TextView strings (replace other hardcoded labels similarly) -->
+    <string name="office_project_label">Office Project</string>
+    <string name="office_project_title">Grocery shopping app design</string>
+    <string name="btn_view_task">View Task</string>
+    <!-- ...add the rest of your UI text here -->
+</resources>

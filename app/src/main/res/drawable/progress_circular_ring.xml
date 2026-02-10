@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background of the ring -->
+    <item>
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="oval">
+            <solid android:color="#40FFFFFF" /> <!-- Light purple -->
+        </shape>
+    </item>
+    <!-- Progress of the ring -->
+    <item>
+        <shape
+            android:shape="ring"
+            android:innerRadiusRatio="2.5"
+            android:thicknessRatio="25.0"
+            android:useLevel="true">
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+</layer-list>
